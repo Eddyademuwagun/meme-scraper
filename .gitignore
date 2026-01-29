@@ -1,0 +1,5 @@
+memes/*.jpg
+
+.eslintcache
+*.tsbuildinfo
+node_modules/
